@@ -27,6 +27,10 @@ namespace StreamChat.Clients
 
         public string CreateToken(string userId, DateTimeOffset? expiration = null, DateTimeOffset? issuedAt = null)
         {
+            // A token whose user_id is null or empty is not a user token.
+            if (string.IsNullOrEmpty(userId))
+                throw new ArgumentException("User ID cannot be null or empty.", nameof(userId));
+
             var payload = new Dictionary<string, object> { { "user_id", userId } };
 
             if (expiration.HasValue)
