@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [2.24.2](https://github.com/GetStream/stream-chat-net/compare/2.24.1...2.24.2) (2026-12-27)
+
+
+### Bug Fixes
+
+* refuse an empty user id when creating a user token ([#231](https://github.com/GetStream/stream-chat-net/issues/231)) ([b76f9ef](https://github.com/GetStream/stream-chat-net/commit/b76f9ef52ff6929f9e54d8667e95bd3f42f89ae0))
+
 ### [2.24.1](https://github.com/GetStream/stream-chat-net/compare/2.24.0...2.24.1) (2026-11-17)
 
 
